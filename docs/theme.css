@@ -1,0 +1,18 @@
+/* Charte graphique : couleurs relevées sur le logo officiel du Ministère du Commerce Intérieur
+   (bande tricolore vert, jaune, rouge ; texte noir sur fond blanc). */
+:root {
+  --c-vert: #115c32;
+  --c-jaune: #fcd316;
+  --c-rouge: #e00e25;
+  --c-primaire: #115c32;        /* boutons, titres, sélection */
+  --c-primaire-fonce: #0b4324;  /* survol des boutons */
+  --c-accent: #fcd316;          /* barre de progression, contour de focus */
+  --c-texte: #111111;
+  --c-texte-doux: #55605b;
+  --c-fond: #f5f6f5;
+  --c-carte: #ffffff;
+  --c-bord: #d6dbd8;
+  --c-erreur: #c20d20;
+  --police: "Montserrat", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --rayon: 8px;
+}
